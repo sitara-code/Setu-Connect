@@ -1,0 +1,114 @@
+/* --- Neon Purple & Pink Design System --- */
+:root {
+    --bg-dark: #0f172a;
+    --card-dark: #1e293b;
+    --accent-purple: #c084fc; /* Vibrant Purple for text */
+    --accent-pink: #f472b6;   /* Soft Neon Pink for highlights */
+    --accent-red: #f43f5e;
+    --text-main: #fdf2f8;     /* Very light pinkish white for readability */
+    --text-muted: #d8b4fe;    /* Light purple for secondary text */
+    --glass-border: rgba(192, 132, 252, 0.2);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--accent-purple); /* All main writing is now Purple */
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+/* --- Glow Navbar --- */
+.main-nav {
+    background: rgba(15, 23, 42, 0.9) !important;
+    backdrop-filter: blur(12px);
+    border-bottom: 2px solid var(--accent-pink); /* Pink border at top */
+}
+
+/* Changing "SETU" to Pink and "CONNECT" to Purple */
+.navbar-brand { color: var(--accent-pink) !important; font-weight: 800; }
+.text-info { color: var(--accent-purple) !important; }
+
+/* --- Dark Hero --- */
+.hero-gradient {
+    background: radial-gradient(circle at top right, #2e1065, #0f172a);
+    padding: 60px 0 100px 0;
+    border-bottom: 1px solid var(--glass-border);
+}
+
+.hero-gradient h1 { color: var(--accent-pink); } /* Hero Title in Pink */
+.hero-gradient p { color: var(--accent-purple); } /* Subtitle in Purple */
+
+/* --- Neon Glass Cards --- */
+.custom-card {
+    background: var(--card-dark);
+    border: 2px solid var(--accent-purple); /* Purple border for cards */
+    border-radius: 24px;
+    padding: 30px;
+    margin-top: -50px;
+    box-shadow: 0 0 20px rgba(192, 132, 252, 0.1);
+}
+
+/* Header Icons */
+.bg-soft-red { background: rgba(244, 63, 94, 0.15); color: var(--accent-red); border: 1px solid var(--accent-red); }
+.bg-soft-blue { background: rgba(244, 114, 182, 0.15); color: var(--accent-pink); border: 1px solid var(--accent-pink); }
+
+/* --- Buttons --- */
+.btn-info {
+    background: var(--accent-pink); /* Primary buttons now Pink */
+    color: #000;
+    font-weight: 700;
+    border: none;
+}
+
+.btn-outline-secondary {
+    border: 1px solid var(--accent-purple);
+    color: var(--accent-purple);
+}
+
+.btn-outline-secondary:hover {
+    background: var(--accent-pink);
+    color: #000;
+}
+
+/* --- Forms & Inputs --- */
+.form-control {
+    background: #1e293b !important;
+    border: 1px solid var(--accent-purple) !important;
+    color: var(--accent-pink) !important; /* Writing in inputs is Pink */
+}
+
+/* --- Diagnosis & Doubts --- */
+.diagnosis-card {
+    background: rgba(192, 132, 252, 0.05);
+    border-left: 5px solid var(--accent-pink);
+    border-radius: 12px;
+    padding: 20px;
+    color: var(--text-main); /* Result text is light pinkish-white */
+}
+
+.doubt-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--accent-purple);
+    border-radius: 16px;
+    padding: 20px;
+}
+
+/* --- Resource Grid --- */
+.clickable {
+    background: rgba(192, 132, 252, 0.05);
+    border: 1px solid var(--accent-purple);
+    border-radius: 16px;
+    color: var(--accent-pink) !important;
+}
+
+.clickable:hover {
+    background: var(--accent-pink) !important;
+    color: #000 !important;
+}
+
+.clickable:hover * { color: #000 !important; }
+
+/* --- Text Fixes for Readability --- */
+h3, h4, h5, .fw-bold { color: var(--accent-pink); } /* All Headings are Pink */
+.text-muted { color: var(--text-muted) !important; }
